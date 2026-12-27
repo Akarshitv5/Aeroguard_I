@@ -1,4 +1,4 @@
-# AeroGuard India
+# AeroGuard_I
 
 Real-time air quality monitoring and 24-hour ML forecasting dashboard covering **31 Indian states and UTs**. Unlike dashboards that rely only on PM2.5, AeroGuard India calculates **CPCB-aligned AQI** from all **6 core pollutants** (`PM2.5`, `PM10`, `NO2`, `SO2`, `O3`, `CO`) and highlights the dominant pollutant driving air quality.
 
